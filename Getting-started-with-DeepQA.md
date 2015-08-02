@@ -28,5 +28,10 @@ coming...
 ### Benchmark
 Results of input and predicted output can be tested against the original _Neural Conversation Model_ vs _Cleverbot_ results, published [here]( http://ai.stanford.edu/~quocle/QAresults.pdf).
 
-### Helpful code
-* Karpathy's RNN-char implementation (multimodal LSTM networks that's based off "Sequence to Sequence") at [GitXiv](http://gitxiv.com/posts/W6Y3pLrEAG5jmuJzz/char-rnn), in [torch](https://github.com/karpathy/char-rnn) and [python](https://gist.github.com/karpathy/d4dee566867f8291f086)
+## Sequence to sequence learning - existing examples & code
+As the model used in the paper is [Sequence to sequence learning](http://arxiv.org/abs/1409.3215) (seq2seq) by Ilya Sutskever, Oriol Vinyals, and Quoc V. Le it would make sense to start there. Various code samples can be found which do relatively similar things:
+* _"Recurrent Neural Network Regularization"_: LSTMs with dropout by the very same Ilya Sutskever & Oriol Vinyals, as well as Wojciech Zaremba. Code and paper at [GitXiv](http://gitxiv.com/posts/Y9BHBycniQ8YsuDWo/recurrent-neural-network-regularization-with-lstm-units)
+* _"Learning to Execute"_: The previous LSTM variant on text sequences by Wojciech Zaremba and Ilya Sutskever, code and paper at [GitXiv](http://gitxiv.com/posts/pehK4KuLhEDGMLE7i/learning-to-execute)
+* _"Generating Sequences With Recurrent Neural Networks"_: LSTMs on text sequences by Alex Graves, code and paper also at [GitXiv](http://gitxiv.com/posts/8K4zue2oTA4Zb9fZH/generating-handwriting-with-recurrent-neural-networks)
+* _"RNN-char"_: multimodal RNN, LSTM, and GRU networks based off "Sequence to Sequence" by Andrej Karpathy at [GitXiv](http://gitxiv.com/posts/W6Y3pLrEAG5jmuJzz/char-rnn), in [torch](https://github.com/karpathy/char-rnn) and [python](https://gist.github.com/karpathy/d4dee566867f8291f086)
+* _"A Neural Network for Factoid Question Answering over Paragraphs"_: A QA model using a dependency-tree RNN (DT-RNN) by Mohit Iyyer, Jordan Boyd-Graber, Leonardo Claudino, Richard Socher and Hal Daum´e III, code and paper also at [GitXiv](http://gitxiv.com/posts/5ph2ZnRnCwspr257Z/a-neural-network-for-factoid-question-answering-over)
