@@ -24,6 +24,7 @@ A Neural Conversation Model (DeepQA) is based on recent work which proposed to u
 
 ### Datasets
 coming...
+http://opendata.stackexchange.com/questions/5589/movie-script-database
 
 ### Benchmark
 Results of input and predicted output can be tested against the original _Neural Conversation Model_ vs _Cleverbot_ results, published [here]( http://ai.stanford.edu/~quocle/QAresults.pdf).
